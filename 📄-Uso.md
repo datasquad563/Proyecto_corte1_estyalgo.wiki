@@ -1,6 +1,3 @@
-
-# 📄 uso.md
-
 ### Ejecución
 
 Para iniciar la aplicación, ejecuta:
