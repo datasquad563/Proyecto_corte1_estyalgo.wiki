@@ -1,6 +1,3 @@
-# 📄 contribuciones.md
-
-### Contribuciones
 
 Las contribuciones son bienvenidas 🎉.
 
