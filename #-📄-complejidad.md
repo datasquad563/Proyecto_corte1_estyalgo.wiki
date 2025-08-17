@@ -1,4 +1,3 @@
-# 📄 complejidad.md
 
 ### Complejidad Algorítmica
 
