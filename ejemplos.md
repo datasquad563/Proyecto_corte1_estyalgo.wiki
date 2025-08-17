@@ -1,5 +1,3 @@
-# 📄 ejemplos.md
-
 ### Ejemplo de uso
 
 #### Entrada
