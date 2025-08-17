@@ -1,5 +1,3 @@
-# 📄 introduccion.md
-
 El **Sistema de Recomendación de Autos** es una aplicación en **Python** con interfaz en **Streamlit** que ayuda a los usuarios a encontrar el vehículo que mejor se adapta a sus preferencias.
 
 El sistema utiliza:
