@@ -1,7 +1,3 @@
-# 📄 instalacion.md
-
-### Instalación
-
 #### Requisitos
 
 * Python 3.8+
